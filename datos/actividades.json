@@ -1,0 +1,4 @@
+[
+  { "titulo": "Comprar ", "prioridad": "alta", "estado": "pendiente" },
+  { "titulo": "Preparar ", "prioridad": "media", "estado": "pendiente" }
+]

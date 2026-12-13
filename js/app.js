@@ -1,8 +1,20 @@
 // La lista de tareas: un arreglo de objetos.
-const tareas = [
-  { titulo: "Comprar café", prioridad: "alta", estado: "pendiente" },
-  { titulo: "Leer", prioridad: "baja", estado: "completada" },
-];
+let tareas = [];
+
+async function cargarTareas() {
+  try {
+    const respuesta = await fetch("datos/actividades.json");
+    if (!respuesta.ok) {
+      throw new Error("No se pudo cargar");
+    }
+    tareas = await respuesta.json();
+    renderTareas();
+  } catch (error) {
+    aviso.textContent = "No se pudieron cargar las tareas. Intenta recargar.";
+  }
+}
+
+cargarTareas();
 
 // ¿Es válido el título? (entre 3 y 80 caracteres)
 function esTituloValido(titulo) {
