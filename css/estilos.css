@@ -82,6 +82,8 @@ label {
     margin-top: 10px;
 }
 
+.hecha { text-decoration: line-through; }
+
 input,
 textarea,
 select {
@@ -135,3 +137,5 @@ footer {
         padding: 40px;
     }
 }
+
+
